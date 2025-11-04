@@ -1,0 +1,6 @@
+- [x] Correct 'Appbar' to 'AppBar' in appBar.
+- [x] Fix 'crossAxisAlignment.strech' to 'stretch'.
+- [x] Fix validator syntax: '==>' to '=>'.
+- [x] Remove the duplicate TextFormField for product name.
+- [x] Fix price parsing: '?0.0' to '?? 0.0'.
+- [x] Fix ElevatedButton nesting by removing extra 'ElevatedButton('.
