@@ -1,6 +1,5 @@
-- [x] Correct 'Appbar' to 'AppBar' in appBar.
-- [x] Fix 'crossAxisAlignment.strech' to 'stretch'.
-- [x] Fix validator syntax: '==>' to '=>'.
-- [x] Remove the duplicate TextFormField for product name.
-- [x] Fix price parsing: '?0.0' to '?? 0.0'.
-- [x] Fix ElevatedButton nesting by removing extra 'ElevatedButton('.
+# TODO for Fixing cart_provider.dart
+
+- [ ] Fix syntax errors: Add spaces in method declarations (e.g., `Future<void> placeOrder()`)
+- [ ] Update `CartItem.fromJson` to handle missing 'quantity' by defaulting to 1
+- [ ] Modify `removeItem` to decrement quantity if >1, else remove the item
